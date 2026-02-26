@@ -1,0 +1,39 @@
+local constants = {
+  TICRATE = 35,
+
+  ev_keydown = 0,
+  ev_keyup = 1,
+  ev_mouse = 2,
+  ev_joystick = 3,
+
+  KEY_RIGHTARROW = 0xAE,
+  KEY_LEFTARROW = 0xAC,
+  KEY_UPARROW = 0xAD,
+  KEY_DOWNARROW = 0xAF,
+  KEY_ESCAPE = 27,
+  KEY_ENTER = 13,
+  KEY_TAB = 9,
+  KEY_F1 = 0x80 + 0x3B,
+  KEY_F2 = 0x80 + 0x3C,
+  KEY_F3 = 0x80 + 0x3D,
+  KEY_F4 = 0x80 + 0x3E,
+  KEY_F5 = 0x80 + 0x3F,
+  KEY_F6 = 0x80 + 0x40,
+  KEY_F7 = 0x80 + 0x41,
+  KEY_F8 = 0x80 + 0x42,
+  KEY_F9 = 0x80 + 0x43,
+  KEY_F10 = 0x80 + 0x44,
+  KEY_F11 = 0x80 + 0x57,
+  KEY_F12 = 0x80 + 0x58,
+
+  KEY_BACKSPACE = 127,
+  KEY_PAUSE = 0xFF,
+  KEY_EQUALS = 0x3D,
+  KEY_MINUS = 0x2D,
+  KEY_RSHIFT = 0x80 + 0x36,
+  KEY_RCTRL = 0x80 + 0x1D,
+  KEY_RALT = 0x80 + 0x38,
+  KEY_LALT = 0x80 + 0x38
+}
+
+return constants
