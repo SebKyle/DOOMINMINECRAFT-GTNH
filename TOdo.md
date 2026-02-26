@@ -1,1 +1,0 @@
-Need to create a setup .sh file that runs wget for all of the raw files in the github since wget is used. 
